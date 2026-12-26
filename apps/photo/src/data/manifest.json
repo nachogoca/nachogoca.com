@@ -1,7 +1,7 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-12-26T03:01:39.565Z",
+  "generatedAt": "2026-12-26T05:22:17.546Z",
   "series": [
     {
       "slug": "scotland-2025",
@@ -79,6 +79,24 @@
             "jpg"
           ],
           "color": "#585858",
+          "alt": "Scotland, 2025",
+          "date": "2025-05-04"
+        },
+        {
+          "id": "0050a147f00a",
+          "key": "2025/05_scotland/0050a147f00a",
+          "w": 2400,
+          "h": 1600,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#e8e8e8",
           "alt": "Scotland, 2025",
           "date": "2025-05-04"
         },
@@ -427,6 +445,32 @@
       ]
     },
     {
+      "slug": "crete-2025",
+      "title": "Crete",
+      "date": "2025-06-28",
+      "year": 2025,
+      "cover": "86bfffa8faa9",
+      "images": [
+        {
+          "id": "86bfffa8faa9",
+          "key": "2025/06-27_crete/86bfffa8faa9",
+          "w": 1600,
+          "h": 2849,
+          "widths": [
+            800,
+            1600
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#384848",
+          "alt": "Crete, 2025",
+          "date": "2025-06-28"
+        }
+      ]
+    },
+    {
       "slug": "japan-2025",
       "title": "Japan",
       "date": "2025-10-05",
@@ -450,6 +494,33 @@
           "color": "#080808",
           "alt": "Japan, 2025",
           "date": "2025-10-05"
+        }
+      ]
+    },
+    {
+      "slug": "tempelhofer-feld-2025",
+      "title": "Tempelhofer Feld",
+      "date": "2025-11-03",
+      "year": 2025,
+      "cover": "e07d18dfbc2c",
+      "images": [
+        {
+          "id": "e07d18dfbc2c",
+          "key": "2025/11-03_tempelhofer_feld/e07d18dfbc2c",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#181808",
+          "alt": "Tempelhofer Feld, 2025",
+          "date": "2025-11-03"
         }
       ]
     },
@@ -495,6 +566,78 @@
           "color": "#d8d8e8",
           "alt": "Tromsø, 2026",
           "date": "2026-03-25"
+        }
+      ]
+    },
+    {
+      "slug": "iceland-2026",
+      "title": "Iceland",
+      "date": "2026-08-31",
+      "year": 2026,
+      "cover": "c15e1cf6520f",
+      "images": [
+        {
+          "id": "c15e1cf6520f",
+          "key": "2026/08-28_iceland/c15e1cf6520f",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Iceland, 2026",
+          "date": "2026-08-31"
+        },
+        {
+          "id": "21bc2a363486",
+          "key": "2026/08-28_iceland/21bc2a363486",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#282838",
+          "alt": "Iceland, 2026",
+          "date": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "slug": "berlin-kites-2026",
+      "title": "Berlin Kites",
+      "date": "2026-09-12",
+      "year": 2026,
+      "cover": "2714af49eddc",
+      "images": [
+        {
+          "id": "2714af49eddc",
+          "key": "2026/09_berlin_kites/2714af49eddc",
+          "w": 2400,
+          "h": 3607,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#586868",
+          "alt": "Berlin Kites, 2026",
+          "date": "2026-09-12"
         }
       ]
     }
