@@ -1,7 +1,7 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-11-21T21:32:37.122Z",
+  "generatedAt": "2026-12-26T03:01:39.565Z",
   "series": [
     {
       "slug": "scotland-2025",
@@ -423,6 +423,33 @@
           "color": "#180808",
           "alt": "Scotland, 2025",
           "date": "2025-05-07"
+        }
+      ]
+    },
+    {
+      "slug": "japan-2025",
+      "title": "Japan",
+      "date": "2025-10-05",
+      "year": 2025,
+      "cover": "bdbebdc41279",
+      "images": [
+        {
+          "id": "bdbebdc41279",
+          "key": "2025/10_japan/bdbebdc41279",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Japan, 2025",
+          "date": "2025-10-05"
         }
       ]
     },
