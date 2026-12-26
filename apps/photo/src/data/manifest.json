@@ -1,69 +1,15 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-12-26T05:22:17.546Z",
+  "generatedAt": "2026-12-26T05:42:49.672Z",
   "series": [
     {
       "slug": "scotland-2025",
       "title": "Scotland",
-      "date": "2025-05-03",
+      "date": "2025-05-04",
       "year": 2025,
       "cover": "9aea4ab38b11",
       "images": [
-        {
-          "id": "0c18ffad925c",
-          "key": "2025/05_scotland/0c18ffad925c",
-          "w": 2400,
-          "h": 3600,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#282838",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-03"
-        },
-        {
-          "id": "1e77d4de83e8",
-          "key": "2025/05_scotland/1e77d4de83e8",
-          "w": 2400,
-          "h": 3600,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#c8c8d8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-03"
-        },
-        {
-          "id": "bd13242c7aa7",
-          "key": "2025/05_scotland/bd13242c7aa7",
-          "w": 2400,
-          "h": 1600,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#c8d8d8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-03"
-        },
         {
           "id": "6ac076ac0816",
           "key": "2025/05_scotland/6ac076ac0816",
@@ -525,6 +471,213 @@
       ]
     },
     {
+      "slug": "panama-2026",
+      "title": "Panama",
+      "date": "2026-01-08",
+      "year": 2026,
+      "cover": "4145dd52efb5",
+      "images": [
+        {
+          "id": "4145dd52efb5",
+          "key": "2026/01_panama/4145dd52efb5",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#180808",
+          "alt": "Panama, 2026",
+          "date": "2026-01-08"
+        },
+        {
+          "id": "3e3394933b12",
+          "key": "2026/01_panama/3e3394933b12",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#482818",
+          "alt": "Panama, 2026",
+          "date": "2026-01-08"
+        },
+        {
+          "id": "b8f4b85b6229",
+          "key": "2026/01_panama/b8f4b85b6229",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Panama, 2026",
+          "date": "2026-01-08"
+        },
+        {
+          "id": "92cebf16e5b6",
+          "key": "2026/01_panama/92cebf16e5b6",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#c8c8c8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-08"
+        },
+        {
+          "id": "9b1161329c35",
+          "key": "2026/01_panama/9b1161329c35",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8a8a8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "04a368f9638c",
+          "key": "2026/01_panama/04a368f9638c",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8a8a8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "a102b9624e96",
+          "key": "2026/01_panama/a102b9624e96",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#383838",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "1ca28836ba57",
+          "key": "2026/01_panama/1ca28836ba57",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#182808",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "7f14d0e0c02d",
+          "key": "2026/01_panama/7f14d0e0c02d",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#b8b8a8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "e216fbfa81dd",
+          "key": "2026/01_panama/e216fbfa81dd",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8c8d8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        },
+        {
+          "id": "2f304ff1289d",
+          "key": "2026/01_panama/2f304ff1289d",
+          "w": 2400,
+          "h": 1350,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#b8c8c8",
+          "alt": "Panama, 2026",
+          "date": "2026-01-09"
+        }
+      ]
+    },
+    {
       "slug": "tromso-norway-2026",
       "title": "Tromsø",
       "date": "2026-03-25",
@@ -574,7 +727,7 @@
       "title": "Iceland",
       "date": "2026-08-31",
       "year": 2026,
-      "cover": "c15e1cf6520f",
+      "cover": "21bc2a363486",
       "images": [
         {
           "id": "c15e1cf6520f",
