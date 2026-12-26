@@ -1,7 +1,7 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-12-26T05:42:49.672Z",
+  "generatedAt": "2026-12-26T05:43:45.837Z",
   "series": [
     {
       "slug": "scotland-2025",
@@ -387,32 +387,6 @@
           "color": "#180808",
           "alt": "Scotland, 2025",
           "date": "2025-05-07"
-        }
-      ]
-    },
-    {
-      "slug": "crete-2025",
-      "title": "Crete",
-      "date": "2025-06-28",
-      "year": 2025,
-      "cover": "86bfffa8faa9",
-      "images": [
-        {
-          "id": "86bfffa8faa9",
-          "key": "2025/06-27_crete/86bfffa8faa9",
-          "w": 1600,
-          "h": 2849,
-          "widths": [
-            800,
-            1600
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#384848",
-          "alt": "Crete, 2025",
-          "date": "2025-06-28"
         }
       ]
     },
