@@ -1,7 +1,7 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-12-26T05:43:45.837Z",
+  "generatedAt": "2026-12-28T04:15:23.184Z",
   "series": [
     {
       "slug": "scotland-2025",
@@ -29,42 +29,6 @@
           "date": "2025-05-04"
         },
         {
-          "id": "0050a147f00a",
-          "key": "2025/05_scotland/0050a147f00a",
-          "w": 2400,
-          "h": 1600,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#e8e8e8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-04"
-        },
-        {
-          "id": "e7da54e96196",
-          "key": "2025/05_scotland/e7da54e96196",
-          "w": 2400,
-          "h": 1800,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#d8e8f8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-06"
-        },
-        {
           "id": "6071d43e3bb2",
           "key": "2025/05_scotland/6071d43e3bb2",
           "w": 2400,
@@ -79,42 +43,6 @@
             "jpg"
           ],
           "color": "#b8d8e8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-06"
-        },
-        {
-          "id": "9956446a5e7e",
-          "key": "2025/05_scotland/9956446a5e7e",
-          "w": 2400,
-          "h": 3200,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#d8e8f8",
-          "alt": "Scotland, 2025",
-          "date": "2025-05-06"
-        },
-        {
-          "id": "77bf20a8b05f",
-          "key": "2025/05_scotland/77bf20a8b05f",
-          "w": 2400,
-          "h": 3200,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#c8d8e8",
           "alt": "Scotland, 2025",
           "date": "2025-05-06"
         },
@@ -524,24 +452,6 @@
           "date": "2026-01-08"
         },
         {
-          "id": "9b1161329c35",
-          "key": "2026/01_panama/9b1161329c35",
-          "w": 2400,
-          "h": 1350,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#a8a8a8",
-          "alt": "Panama, 2026",
-          "date": "2026-01-09"
-        },
-        {
           "id": "04a368f9638c",
           "key": "2026/01_panama/04a368f9638c",
           "w": 2400,
@@ -675,52 +585,16 @@
           "color": "#c8c8c8",
           "alt": "Tromsø, 2026",
           "date": "2026-03-25"
-        },
-        {
-          "id": "c91497baa1b9",
-          "key": "2026/03_tromso_norway/c91497baa1b9",
-          "w": 2400,
-          "h": 1597,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#d8d8e8",
-          "alt": "Tromsø, 2026",
-          "date": "2026-03-25"
         }
       ]
     },
     {
       "slug": "iceland-2026",
       "title": "Iceland",
-      "date": "2026-08-31",
+      "date": "2026-09-01",
       "year": 2026,
       "cover": "21bc2a363486",
       "images": [
-        {
-          "id": "c15e1cf6520f",
-          "key": "2026/08-28_iceland/c15e1cf6520f",
-          "w": 2400,
-          "h": 1602,
-          "widths": [
-            800,
-            1600,
-            2400
-          ],
-          "formats": [
-            "avif",
-            "jpg"
-          ],
-          "color": "#080808",
-          "alt": "Iceland, 2026",
-          "date": "2026-08-31"
-        },
         {
           "id": "21bc2a363486",
           "key": "2026/08-28_iceland/21bc2a363486",
