@@ -1,7 +1,7 @@
 {
   "version": 1,
   "imageBase": "https://img.nachogoca.com",
-  "generatedAt": "2026-12-28T04:15:23.184Z",
+  "generatedAt": "2027-01-02T06:11:52.623Z",
   "series": [
     {
       "slug": "scotland-2025",
@@ -369,6 +369,502 @@
           "color": "#181808",
           "alt": "Tempelhofer Feld, 2025",
           "date": "2025-11-03"
+        }
+      ]
+    },
+    {
+      "slug": "galapagos-2026",
+      "title": "Galápagos",
+      "date": "2026-01-10",
+      "year": 2026,
+      "description": "Islas Galápagos, Ecuador",
+      "cover": "1a7ea130eb06",
+      "images": [
+        {
+          "id": "1a7ea130eb06",
+          "key": "2026/01_galapagos/1a7ea130eb06",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#78a8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "f1f2012f2e24",
+          "key": "2026/01_galapagos/f1f2012f2e24",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8b8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-16"
+        },
+        {
+          "id": "fdfcdc2a9d80",
+          "key": "2026/01_galapagos/fdfcdc2a9d80",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-12"
+        },
+        {
+          "id": "66d9efcd4f37",
+          "key": "2026/01_galapagos/66d9efcd4f37",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#b8c8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-12"
+        },
+        {
+          "id": "88b8bbfdb310",
+          "key": "2026/01_galapagos/88b8bbfdb310",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#586868",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-14"
+        },
+        {
+          "id": "8cf957deac14",
+          "key": "2026/01_galapagos/8cf957deac14",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#483838",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "a1b1231afc6e",
+          "key": "2026/01_galapagos/a1b1231afc6e",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#98a8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-15"
+        },
+        {
+          "id": "25b2737e26ec",
+          "key": "2026/01_galapagos/25b2737e26ec",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8a8a8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-20"
+        },
+        {
+          "id": "cc9ef16a7049",
+          "key": "2026/01_galapagos/cc9ef16a7049",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8b8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-16"
+        },
+        {
+          "id": "2a486f8e6156",
+          "key": "2026/01_galapagos/2a486f8e6156",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#385878",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-16"
+        },
+        {
+          "id": "afdf2507657d",
+          "key": "2026/01_galapagos/afdf2507657d",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#181818",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-20"
+        },
+        {
+          "id": "0360649737fd",
+          "key": "2026/01_galapagos/0360649737fd",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#684838",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "fdb317351661",
+          "key": "2026/01_galapagos/fdb317351661",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#181818",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "b667070be07d",
+          "key": "2026/01_galapagos/b667070be07d",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#9898a8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-15"
+        },
+        {
+          "id": "a59a9bd89236",
+          "key": "2026/01_galapagos/a59a9bd89236",
+          "w": 2400,
+          "h": 1602,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#282808",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-11"
+        },
+        {
+          "id": "8dc368688336",
+          "key": "2026/01_galapagos/8dc368688336",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#686868",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-14"
+        },
+        {
+          "id": "df32f4d9cc0d",
+          "key": "2026/01_galapagos/df32f4d9cc0d",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#180808",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "f843e8f82759",
+          "key": "2026/01_galapagos/f843e8f82759",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#785848",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "7c161bf9132b",
+          "key": "2026/01_galapagos/7c161bf9132b",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#182838",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-14"
+        },
+        {
+          "id": "62d0aaa844d3",
+          "key": "2026/01_galapagos/62d0aaa844d3",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "7932a0abc9ba",
+          "key": "2026/01_galapagos/7932a0abc9ba",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#a8a8b8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-16"
+        },
+        {
+          "id": "1e92dd2250be",
+          "key": "2026/01_galapagos/1e92dd2250be",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#685858",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-13"
+        },
+        {
+          "id": "fbcbbc5bc451",
+          "key": "2026/01_galapagos/fbcbbc5bc451",
+          "w": 2400,
+          "h": 3595,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#282828",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-11"
+        },
+        {
+          "id": "a8034f9e4122",
+          "key": "2026/01_galapagos/a8034f9e4122",
+          "w": 2400,
+          "h": 1613,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#080808",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-17"
+        },
+        {
+          "id": "ea5e417f25cc",
+          "key": "2026/01_galapagos/ea5e417f25cc",
+          "w": 2400,
+          "h": 3571,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#586878",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-14"
+        },
+        {
+          "id": "95ea08c666c2",
+          "key": "2026/01_galapagos/95ea08c666c2",
+          "w": 2400,
+          "h": 3595,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#282818",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-11"
+        },
+        {
+          "id": "ff2f1c34d813",
+          "key": "2026/01_galapagos/ff2f1c34d813",
+          "w": 2400,
+          "h": 1354,
+          "widths": [
+            800,
+            1600,
+            2400
+          ],
+          "formats": [
+            "avif",
+            "jpg"
+          ],
+          "color": "#68d8e8",
+          "alt": "Galápagos, 2026",
+          "date": "2026-01-18"
         }
       ]
     },
