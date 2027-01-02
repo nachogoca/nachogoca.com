@@ -1,7 +1,7 @@
 ---
 import Layout from "../components/Layout.astro";
 import Picture from "../components/Picture.astro";
-import { series, coverOf, src, formatDate, type Series } from "../lib/manifest";
+import { series, coverOf, jpg, formatDate, type Series } from "../lib/manifest";
 
 export function getStaticPaths() {
   return series.map((s, i) => ({
@@ -20,7 +20,7 @@ const { s, newer, older } = Astro.props;
 <Layout
   title={`${s.title} — Nacho González Photography`}
   description={s.description ?? `${s.title}, ${s.year}. Photographs by Nacho González.`}
-  image={src(coverOf(s), 1600, "jpg")}
+  image={jpg(coverOf(s))}
 >
   <header class="series-head">
     <h1>{s.title}</h1>
@@ -32,7 +32,7 @@ const { s, newer, older } = Astro.props;
     {s.images.map((p, i) => (
       <li>
         <figure>
-          <a href={src(p, p.widths.at(-1)!, "jpg")} data-lightbox data-index={i}>
+          <a href={jpg(p)} data-lightbox data-index={i}>
             <Picture photo={p} sizes="(min-width: 1400px) 1368px, 100vw" eager={i === 0} />
           </a>
           {p.caption && <figcaption>{p.caption}</figcaption>}
@@ -56,18 +56,21 @@ const { s, newer, older } = Astro.props;
 </Layout>
 
 <script>
-  // Progressive enhancement: without JS, each photo links to its full-size JPEG.
+  // Progressive enhancement: without JS, each photo links to its JPEG.
   const links = [...document.querySelectorAll<HTMLAnchorElement>("[data-lightbox]")];
   const dialog = document.querySelector<HTMLDialogElement>("dialog.lightbox");
   if (dialog && links.length) {
     const img = dialog.querySelector("img")!;
     let index = 0;
+    // The large sizes exist only as AVIF. The first photo is loaded at once, so it shows what this browser takes.
+    const avif = () => links.some((a) => a.querySelector("img")!.currentSrc.endsWith(".avif"));
     const show = (i: number) => {
       index = (i + links.length) % links.length;
       const inner = links[index]!.querySelector("img")!;
-      img.src = inner.currentSrc || links[index]!.href;
-      img.srcset = inner.srcset;
+      const source = avif() ? inner.parentElement!.querySelector("source") : null;
       img.sizes = "100vw";
+      img.srcset = source?.srcset ?? "";
+      img.src = inner.currentSrc || links[index]!.href;
       img.alt = inner.alt;
     };
     links.forEach((a, i) =>

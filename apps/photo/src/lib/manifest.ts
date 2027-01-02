@@ -6,7 +6,7 @@ export type Format = "avif" | "jpg";
 
 export interface Photo {
   id: string;
-  /** Object key prefix; files live at `${imageBase}/${key}-${width}.${format}`. */
+  /** Object key prefix; files live at `${imageBase}/${key}-${width}.${format}`. AVIF in every width, JPEG only in jpgWidth(). */
   key: string;
   w: number;
   h: number;
@@ -43,8 +43,17 @@ export function src(p: Photo, width: number, format: Format): string {
   return `${manifest.imageBase}/${p.key}-${width}.${format}`;
 }
 
-export function srcset(p: Photo, format: Format): string {
-  return p.widths.map((w) => `${src(p, w, format)} ${w}w`).join(", ");
+export function srcset(p: Photo): string {
+  return p.widths.map((w) => `${src(p, w, "avif")} ${w}w`).join(", ");
+}
+
+/** The one width there is a JPEG of. Same rule as JPEG_WIDTH in tools/publish-photos/publish.mjs. */
+export function jpgWidth(p: Photo): number {
+  return p.widths.filter((w) => w <= 1600).at(-1) ?? p.widths.at(-1)!;
+}
+
+export function jpg(p: Photo): string {
+  return src(p, jpgWidth(p), "jpg");
 }
 
 export function coverOf(s: Series): Photo {

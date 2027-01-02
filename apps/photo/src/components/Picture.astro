@@ -1,5 +1,5 @@
 ---
-import { src, srcset, type Photo } from "../lib/manifest";
+import { jpg, srcset, type Photo } from "../lib/manifest";
 
 interface Props {
   photo: Photo;
@@ -8,14 +8,11 @@ interface Props {
   class?: string;
 }
 const { photo, sizes, eager = false, class: className } = Astro.props;
-const fallbackWidth = photo.widths.find((w) => w >= 1600) ?? photo.widths.at(-1)!;
 ---
 <picture class={className}>
-  {photo.formats.includes("avif") && <source type="image/avif" srcset={srcset(photo, "avif")} sizes={sizes} />}
+  {photo.formats.includes("avif") && <source type="image/avif" srcset={srcset(photo)} sizes={sizes} />}
   <img
-    src={src(photo, fallbackWidth, "jpg")}
-    srcset={srcset(photo, "jpg")}
-    sizes={sizes}
+    src={jpg(photo)}
     width={photo.w}
     height={photo.h}
     alt={photo.alt}

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // publish-photos — turn ~/Photography/Portfolio/YYYY/MM_event/*.jpg into the photo site.
 //
-//   1. resize to web widths (AVIF + JPEG), auto-orient, convert to sRGB
+//   1. resize to web widths (AVIF, plus one JPEG), auto-orient, convert to sRGB
 //   2. strip ALL metadata (EXIF/GPS/XMP/IPTC) — only an sRGB ICC profile is embedded
 //   3. upload to R2 under content-hashed keys (idempotent; existing keys are skipped)
 //   4. write apps/photo/src/data/manifest.json (no filenames, no GPS — just ids, sizes, captions)
@@ -20,7 +20,7 @@
 
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync, statSync } from "node:fs";
-import { mkdir, readdir, readFile, writeFile, copyFile, stat } from "node:fs/promises";
+import { mkdir, readdir, readFile, rename, writeFile, copyFile, stat } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -31,6 +31,9 @@ import YAML from "yaml";
 
 const PIPELINE_VERSION = 1; // bump to force regeneration of every derivative
 const WIDTHS = [800, 1600, 2400];
+// Every width as AVIF, and one JPEG for old browsers and link previews: the largest up to this.
+// Same rule as jpgWidth() in apps/photo/src/lib/manifest.ts. Not part of a photo's id, so changing it re-uploads nothing.
+const JPEG_WIDTH = 1600;
 const JPEG = { quality: 82, mozjpeg: true, progressive: true };
 const AVIF = { quality: 55, effort: 4 };
 const IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp"]);
@@ -141,11 +144,12 @@ async function processImage(file, keyPrefix) {
   let widths = WIDTHS.filter((w) => w <= origW);
   if (widths.length === 0) widths = [origW];
   const maxW = widths.at(-1);
+  const jpgW = widths.filter((w) => w <= JPEG_WIDTH).at(-1) ?? maxW;
   const outH = Math.round((origH * maxW) / origW);
 
   const files = [];
   for (const w of widths) {
-    for (const fmt of ["avif", "jpg"]) {
+    for (const fmt of w === jpgW ? ["avif", "jpg"] : ["avif"]) {
       const name = `${key}-${w}.${fmt}`;
       const cached = path.join(cacheDir, name);
       if (!existsSync(cached)) {
@@ -154,7 +158,9 @@ async function processImage(file, keyPrefix) {
         // .withIccProfile('srgb') converts to sRGB and embeds only that colour profile.
         let pipe = sharp(buf).rotate().resize({ width: w, withoutEnlargement: true }).withIccProfile("srgb");
         pipe = fmt === "avif" ? pipe.avif(AVIF) : pipe.jpeg(JPEG);
-        await pipe.toFile(cached);
+        // under another name until it's complete, so a cancelled run can't leave half a picture that looks done
+        await pipe.toFile(`${cached}.part`);
+        await rename(`${cached}.part`, cached);
       }
       files.push({ name, cached, fmt });
     }

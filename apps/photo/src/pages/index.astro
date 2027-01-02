@@ -1,10 +1,10 @@
 ---
 import Layout from "../components/Layout.astro";
 import Picture from "../components/Picture.astro";
-import { series, coverOf, src } from "../lib/manifest";
+import { series, coverOf, jpg } from "../lib/manifest";
 
 const first = series[0];
-const ogImage = first ? src(coverOf(first), 1600, "jpg") : undefined;
+const ogImage = first ? jpg(coverOf(first)) : undefined;
 ---
 <Layout title="Nacho González — Photography" description="Photographs by Nacho González." image={ogImage}>
   <h1 class="visually-hidden">Photography</h1>

@@ -41,7 +41,7 @@ Workers Builds settings, per Worker (the name must match `"name"` in that app's 
    `apps/photo/src/data/manifest.json`. Commit and push that file, and Cloudflare deploys it.
 
 What gets published:
-- 800/1600/2400 px versions in AVIF and JPEG, converted to sRGB.
+- 800/1600/2400 px versions in AVIF, and one 1600 px JPEG for old browsers and link previews, converted to sRGB.
 - **All metadata is stripped: no GPS, no EXIF.**
 - Filenames are content hashes, and the originals never leave your machine.
 - Derivatives are cached in `~/.cache/nachogoca-photos/`, so a re-run only processes new photos.
